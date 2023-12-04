@@ -14,7 +14,7 @@ git clone https://gitlab.com/kinjolab/manual.wiki.git
 * slackの使い方
 * Git & GitHub入門
 * HPCクラスタについて
-* [有限要素法について](https://gitlab.com/kinjolab/manual/-/wikis/About-the-finite-element-method)
+* [有限要素法について](https://github.com/AIPhysicsLab-oit/Manual/wiki/About-the-finite-element-method)
 * elmer入門
 * Gmsh & GetDP入門
 * tex入門
