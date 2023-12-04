@@ -25,7 +25,7 @@ Python 3.11.6ではPytorchが対応していません([2023/12/01現在](https:/
 https://www.python.org/downloads/windows/ 
 
 ↓Pythonをインストールする際必ず`add python.exe to PATH`にチェックを入れてください  
-![スクリーンショット_2023-12-01_144809](uploads/b00c5472c7bfa18c24eb2847e458d6de/スクリーンショット_2023-12-01_144809.png)  
+
 こだわりがなければ`Install Now`  
 
 コマンドプロンプトで`py -V`を実行して、`Python 3.xx.xx`が表示されていれば成功  
