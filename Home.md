@@ -6,7 +6,7 @@
 次のコマンドを使用して、Wikiをコンピュータにダウンロードし編集できるようになります。
 
 ```
-[git clone https://gitlab.com/kinjolab/manual.wiki.git](https://github.com/AIPhysicsLab-oit/Manual.wiki.git)
+git clone https://gitlab.com/kinjolab/manual.wiki.git
 ```
 
 ## Wiki一覧
