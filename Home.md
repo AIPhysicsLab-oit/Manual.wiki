@@ -18,4 +18,4 @@ git clone https://gitlab.com/kinjolab/manual.wiki.git
 * elmer入門
 * Gmsh & GetDP入門
 * tex入門
-* [Pix2Texについて](https://gitlab.com/kinjolab/manual/-/wikis/About-Pix2Tex)
+* [Pix2Texについて](https://github.com/AIPhysicsLab-oit/Manual/wiki/About-Pix2Tex)
